@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# Virtualenvs
+.venv/
+env/
+venv/
+ENV/
+
+# dotenv
+.env
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local persisted indexes and runtime artifacts
+storage/
+*.db
+*.sqlite3
+
+# Misc
+get-pip.py
